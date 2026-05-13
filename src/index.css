@@ -1,0 +1,264 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: rgb(14, 12, 10);
+  color: white;
+  min-height: 100vh;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px 10px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 3.5rem;
+  font-weight: 800;
+  font-family: 'Outfit', 'Inter', cursive, sans-serif;
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 50%, #d35400 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logo::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 4px;
+  background: #f39c12;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.logo:hover::after {
+  width: 100px;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px 10px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: 2px solid #333;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: black;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #f39c12;
+  box-shadow: 0 0 10px rgba(243, 156, 18, 0.5);
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  height: 320px;
+  width: 100%;
+  max-width: 300px;
+  border-radius: 30px;
+  background-color: white;
+  border: 2px solid grey;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+}
+
+.top {
+  height: 65%;
+  background-color: white;
+  padding: 10px;
+}
+
+.top img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20px 20px 5px 5px;
+  border: 1px solid grey;
+}
+
+.middle {
+  height: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.middle h1 {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: black;
+  font-family: cursive;
+}
+
+.bottom {
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottom button {
+  height: 35px;
+  width: 80px;
+  border-radius: 20px;
+  border: none;
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.bottom button:hover {
+  background-color: #333;
+}
+
+.bottom button:active {
+  background-color: grey;
+  color: black;
+}
+
+/* Aarti View Styles */
+.aarti-view-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.aarti-view-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.aarti-view-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f39c12;
+  margin-bottom: 20px;
+  box-shadow: 0 0 20px rgba(243, 156, 18, 0.4);
+}
+
+.aarti-view-title {
+  font-size: 32px;
+  font-family: cursive;
+  color: #f39c12;
+  margin-bottom: 15px;
+}
+
+.back-button {
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: none;
+  background-color: white;
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.back-button:hover {
+  background-color: #f39c12;
+  color: white;
+}
+
+.aarti-text-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.aarti-text {
+  font-size: 18px;
+  line-height: 2;
+  white-space: pre-wrap;
+  color: #ddd;
+}
+
+@media (max-width: 600px) {
+  .search-container {
+    padding: 20px 10px 5px;
+  }
+
+  .parent {
+    gap: 20px;
+    padding: 10px;
+  }
+  
+  .aarti-view-container {
+    padding: 10px;
+  }
+  
+  .aarti-view-image {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .aarti-view-title {
+    font-size: 24px;
+  }
+  
+  .aarti-text {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+}
